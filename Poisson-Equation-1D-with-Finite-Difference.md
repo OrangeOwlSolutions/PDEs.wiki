@@ -38,3 +38,4 @@ with
 
 ![](https://latex.codecogs.com/gif.latex?%5Cunderline%7Bb%7D%20%3D%20%5Cbegin%7Bpmatrix%7D%20f%28x_2%29&plus;%5Cfrac%7BT_a%7D%7B%5CDelta%20x%5E2%7D%5C%5C%20f%28x_3%29%5C%5C%20f%28x_4%29%5C%5C%20%5Cldots%5C%5C%20f%28x_%7BN-2%7D%29%5C%5C%20f%28x_%7BN-1%7D%29&plus;%5Cfrac%7BT_b%7D%7B%5CDelta%20x%5E2%7D%20%5Cend%7Bpmatrix%7D)
 
+Although the system matrix is tridiagonal, in the Matlab code the solution of the linear system is obtained without exploiting this information.
